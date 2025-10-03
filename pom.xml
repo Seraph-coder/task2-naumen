@@ -4,6 +4,25 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
+
+
+    <groupId>org.example</groupId>
+    <artifactId>task2-naumen</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>my-child-module</module>
+    </modules>
+
+    <properties>
+        <commons-lang3.version>3.19.0</commons-lang3.version>
+        <commons-collections4>4.5.0</commons-collections4>
+        <commons-io.version>2.20.0</commons-io.version>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
     <dependencyManagement>
         <dependencies>
             <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-lang3 -->
@@ -26,22 +45,5 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
-
-    <groupId>org.example</groupId>
-    <artifactId>task2-naumen</artifactId>
-    <version>1.0-SNAPSHOT</version>
-    <packaging>pom</packaging>
-    <modules>
-        <module>my-child-module</module>
-    </modules>
-
-    <properties>
-        <commons-lang3.version>3.19.0</commons-lang3.version>
-        <commons-collections4>4.5.0</commons-collections4>
-        <commons-io.version>2.20.0</commons-io.version>
-        <maven.compiler.source>21</maven.compiler.source>
-        <maven.compiler.target>21</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
 
 </project>
